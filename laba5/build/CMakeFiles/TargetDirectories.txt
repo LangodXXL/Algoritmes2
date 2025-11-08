@@ -1,0 +1,3 @@
+/home/langod/Рабочий стол/Laba2/laba5/build/CMakeFiles/laba5.dir
+/home/langod/Рабочий стол/Laba2/laba5/build/CMakeFiles/edit_cache.dir
+/home/langod/Рабочий стол/Laba2/laba5/build/CMakeFiles/rebuild_cache.dir

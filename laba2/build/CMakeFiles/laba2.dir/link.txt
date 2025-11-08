@@ -1,0 +1,1 @@
+/usr/bin/cc CMakeFiles/laba2.dir/main.c.o CMakeFiles/laba2.dir/header.c.o -o laba2  -lm 

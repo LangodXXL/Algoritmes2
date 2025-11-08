@@ -1,0 +1,1 @@
+/usr/bin/cc CMakeFiles/laba5.dir/main.c.o CMakeFiles/laba5.dir/header.c.o -o laba5  -lm 

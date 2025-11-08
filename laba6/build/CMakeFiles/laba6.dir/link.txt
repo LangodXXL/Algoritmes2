@@ -1,0 +1,1 @@
+/usr/bin/cc CMakeFiles/laba6.dir/main.c.o CMakeFiles/laba6.dir/header.c.o -o laba6  -lm 

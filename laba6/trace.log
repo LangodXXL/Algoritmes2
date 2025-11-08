@@ -1,0 +1,16 @@
+Students with average (4.28)
+Smith John (Average: 4.60)
+Doe Jane (Average: 4.40)
+Brown Alice (Average: 5.00)
+
+=== Student by ID 1 ===
+Name: John Smith, Group: CS101, Average: 4.60
+=======================
+
+Student with ID 10 not found
+
+Students with average (4.28)
+Smith John (Average: 4.60)
+Doe Jane (Average: 4.40)
+Brown Alice (Average: 5.00)
+
